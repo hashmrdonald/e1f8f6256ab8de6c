@@ -1,0 +1,422 @@
+[Script Info]
+Title: English (US)
+Original Script: abcasahi  [http://www.crunchyroll.com/user/abcasahi]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,15,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,0010,0010,0008,1
+Style: Show_Title - Sus Maid,Arial,36,&H006A444B,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0010,0010,0018,1
+Style: Ep_Title - Sus Maid,Trebuchet MS,20,&H00B40885,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,150,0,0,1,2,0,3,0010,0040,0060,1
+Style: Narration - Sus Maid,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback - Sus Maid,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics - Sus Maid,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback - Top - Sus Maid,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top - Sus Maid,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0020,1
+Style: sign_2325_2_Napa_Cabbage,Trebuchet MS,16,&H005987A7,&H000000FF,&H0013364A,&H78000000,-1,0,0,0,100,100,0,345,1,2,0,2,0457,0070,0236,1
+Style: sign_4556_29_Salt,Trebuchet MS,18,&H00604D42,&H000000FF,&H00CACBC0,&H00500000,-1,0,0,0,100,100,0,0,1,1,0,8,0436,0170,0209,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00120301,&H78000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0020,1
+Style: sign_23180_243_The_Maid_I_Hired,Arial,26,&H006A444B,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0000,0293,0176,1
+Style: sign_10295_115_The_Maid_I_Hired,Arial,26,&H006A444B,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0003,0283,0031,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:30.66,0:01:35.45,Ep_Title - Sus Maid,Text,0000,0000,0000,,{\fad(500,500)}Episode 6:{\fsp2}     The Maid I Hired Recently Is Weird!?
+Dialogue: 0,0:01:36.96,0:01:39.92,sign_2325_2_Napa_Cabbage,Text,0000,0000,0000,,Napa Cabbage
+Dialogue: 0,0:01:37.80,0:01:39.91,Italics,Lilith,0000,0000,0000,,This napa cabbage looks great, \Nand it's affordable.
+Dialogue: 0,0:01:40.36,0:01:44.05,Italics,Lilith,0000,0000,0000,,I think I'll make creamed chicken \Nwith napa cabbage tonight.
+Dialogue: 0,0:01:44.05,0:01:46.76,Main,Chii,0000,0000,0000,,I'm going to eat my carrots today!
+Dialogue: 0,0:01:46.76,0:01:48.11,Main,Mom,0000,0000,0000,,Really?
+Dialogue: 0,0:01:48.11,0:01:52.12,Main,Chii,0000,0000,0000,,Dad promised he'll give me \Na piggyback ride if I do.
+Dialogue: 0,0:01:52.12,0:01:52.85,Main,Mom,0000,0000,0000,,Oh, really?
+Dialogue: 0,0:01:52.85,0:01:54.38,Main,Mom,0000,0000,0000,,Good for you.
+Dialogue: 0,0:01:55.55,0:01:58.74,Flashback - Sus Maid,Yuuri,0000,0000,0000,,Lilith is my precious family.
+Dialogue: 0,0:02:13.33,0:02:14.64,Main,Yuuri,0000,0000,0000,,It's raining.
+Dialogue: 0,0:02:14.64,0:02:17.98,Main,Yuuri,0000,0000,0000,,Oh, yeah. Lilith is out shopping, isn't she?
+Dialogue: 0,0:02:17.98,0:02:19.80,Main,Lilith,0000,0000,0000,,I'm home.
+Dialogue: 0,0:02:22.93,0:02:25.73,Main,Lilith,0000,0000,0000,,I got caught in a sudden evening shower.
+Dialogue: 0,0:02:25.73,0:02:27.19,Main,Lilith,0000,0000,0000,,I'm all wet.
+Dialogue: 0,0:02:27.70,0:02:28.90,Main,Yuuri,0000,0000,0000,,A towel, right?
+Dialogue: 0,0:02:28.90,0:02:30.22,Main,Yuuri,0000,0000,0000,,I'll go get a towel.
+Dialogue: 0,0:02:32.35,0:02:34.02,Main,Lilith,0000,0000,0000,,Thank you.
+Dialogue: 0,0:02:34.40,0:02:36.28,Main,Yuuri,0000,0000,0000,,You should take a bath.
+Dialogue: 0,0:02:36.28,0:02:37.28,Main,Yuuri,0000,0000,0000,,You'll catch a cold.
+Dialogue: 0,0:02:40.30,0:02:43.64,Main,Lilith,0000,0000,0000,,Would you like to take a bath with me?
+Dialogue: 0,0:02:43.82,0:02:46.64,Main,Yuuri,0000,0000,0000,,We can't do that until we're married!
+Dialogue: 0,0:02:46.95,0:02:49.31,Main,Yuuri,0000,0000,0000,,Sheesh, you're so impatient.
+Dialogue: 0,0:02:55.74,0:02:58.53,Main,Lilith,0000,0000,0000,,Young master, would you like some tea?
+Dialogue: 0,0:02:58.85,0:03:00.55,Main,Yuuri,0000,0000,0000,,Okay, thanks.
+Dialogue: 0,0:03:01.77,0:03:02.83,Main,Lilith,0000,0000,0000,,Here you are.
+Dialogue: 0,0:03:07.24,0:03:09.62,Main,Yuuri,0000,0000,0000,,It's salty! What is this?!
+Dialogue: 0,0:03:10.01,0:03:11.88,sign_4556_29_Salt,Text,0000,0000,0000,,Salt
+Dialogue: 0,0:03:10.39,0:03:11.88,Main,Lilith,0000,0000,0000,,That was salt.
+Dialogue: 0,0:03:11.88,0:03:12.93,Main,Yuuri,0000,0000,0000,,Hey...
+Dialogue: 0,0:03:12.93,0:03:14.56,Main,Lilith,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:03:14.56,0:03:16.05,Main,Lilith,0000,0000,0000,,I'll remake it right away.
+Dialogue: 0,0:03:23.82,0:03:25.80,Italics,Yuuri,0000,0000,0000,,What's gotten into Lilith?
+Dialogue: 0,0:03:25.80,0:03:27.86,Italics,Yuuri,0000,0000,0000,,She's never made a mistake like that before.
+Dialogue: 0,0:03:28.31,0:03:30.73,Italics,Yuuri,0000,0000,0000,,Something doesn't seem right.
+Dialogue: 0,0:03:32.55,0:03:33.62,Main,Yuuri,0000,0000,0000,,Are you all right?
+Dialogue: 0,0:03:33.62,0:03:35.42,Main,Yuuri,0000,0000,0000,,I heard a loud noise!
+Dialogue: 0,0:03:35.42,0:03:36.33,Main,Lilith,0000,0000,0000,,Young master...
+Dialogue: 0,0:03:36.64,0:03:38.41,Main,Lilith,0000,0000,0000,,Is something the matter?
+Dialogue: 0,0:03:39.95,0:03:41.83,Main,Yuuri,0000,0000,0000,,Blood! Your nose is bleeding!
+Dialogue: 0,0:03:41.83,0:03:43.38,Main,Lilith,0000,0000,0000,,Huh? Oh...
+Dialogue: 0,0:03:45.30,0:03:46.87,Main,Lilith,0000,0000,0000,,Pardon me.
+Dialogue: 0,0:03:47.64,0:03:49.70,Main,Lilith,0000,0000,0000,,I'm all better now.
+Dialogue: 0,0:03:51.00,0:03:54.07,Main,Lilith,0000,0000,0000,,I need to get the laundry.
+Dialogue: 0,0:03:56.51,0:04:01.26,Italics,Yuuri,0000,0000,0000,,She's always suspicious, \Nbut today it's more like...
+Dialogue: 0,0:04:04.30,0:04:05.27,Main,Yuuri,0000,0000,0000,,Lilith!
+Dialogue: 0,0:04:08.32,0:04:10.35,Main,Yuuri,0000,0000,0000,,Something's wrong with you, Lilith.
+Dialogue: 0,0:04:10.35,0:04:13.30,Main,Lilith,0000,0000,0000,,I just got a bit dizzy, that's all.
+Dialogue: 0,0:04:13.30,0:04:14.40,Main,Yuuri,0000,0000,0000,,You're burning up.
+Dialogue: 0,0:04:14.40,0:04:17.66,Main,Lilith,0000,0000,0000,,I did notice it's warm today.
+Dialogue: 0,0:04:18.35,0:04:21.54,Main,Lilith,0000,0000,0000,,Shall I dress a little lighter?
+Dialogue: 0,0:04:22.23,0:04:23.12,Main,Lilith,0000,0000,0000,,Just kidding.
+Dialogue: 0,0:04:23.12,0:04:25.43,Main,Yuuri,0000,0000,0000,,It's your body that's hot, stupid!
+Dialogue: 0,0:04:26.24,0:04:29.97,Main,Yuuri,0000,0000,0000,,Take the day off and rest!
+Dialogue: 0,0:04:30.28,0:04:31.47,Main,Yuuri,0000,0000,0000,,Got it?
+Dialogue: 0,0:04:31.47,0:04:32.37,Main,Lilith,0000,0000,0000,,Yes.
+Dialogue: 0,0:04:32.98,0:04:35.45,Italics,Yuuri,0000,0000,0000,,Does she really get it?
+Dialogue: 0,0:04:37.72,0:04:38.65,Main,Yuuri,0000,0000,0000,,Show me.
+Dialogue: 0,0:04:39.62,0:04:41.65,Main,Yuuri,0000,0000,0000,,You do have a fever.
+Dialogue: 0,0:04:44.28,0:04:45.69,Italics,Yuuri,0000,0000,0000,,Is it a cold?
+Dialogue: 0,0:04:45.69,0:04:47.80,Italics,Yuuri,0000,0000,0000,,What do I do in this situation?
+Dialogue: 0,0:04:48.15,0:04:51.98,Italics,Yuuri,0000,0000,0000,,Cool her forehead with something cold \Nand give her something warm to eat?
+Dialogue: 0,0:04:51.98,0:04:53.65,Italics,Yuuri,0000,0000,0000,,No, she needs medicine first.
+Dialogue: 0,0:04:54.40,0:04:56.54,Italics,Yuuri,0000,0000,0000,,Is there any medicine in this mansion?
+Dialogue: 0,0:04:56.54,0:04:58.84,Italics,Yuuri,0000,0000,0000,,Or should I call a doctor?
+Dialogue: 0,0:04:58.84,0:04:59.70,Main,Lilith,0000,0000,0000,,Young master...
+Dialogue: 0,0:05:00.31,0:05:05.88,Main,Lilith,0000,0000,0000,,You mustn't look around \Na lady's room so much.
+Dialogue: 0,0:05:06.28,0:05:07.67,Main,Yuuri,0000,0000,0000,,I-I'm not!
+Dialogue: 0,0:05:07.67,0:05:10.58,Main,Yuuri,0000,0000,0000,,I got antsy because it has the \Nsame nice scent as you, but...
+Dialogue: 0,0:05:10.58,0:05:13.36,Main,Yuuri,0000,0000,0000,,Wait, is there something \Nthat I shouldn't look at?
+Dialogue: 0,0:05:13.36,0:05:15.23,Main,Yuuri,0000,0000,0000,,Never mind that. Sleep!
+Dialogue: 0,0:05:15.59,0:05:16.88,Main,Lilith,0000,0000,0000,,No.
+Dialogue: 0,0:05:16.88,0:05:18.77,Main,Lilith,0000,0000,0000,,You worry too much, young master.
+Dialogue: 0,0:05:19.07,0:05:21.47,Main,Lilith,0000,0000,0000,,I can handle this just fine.
+Dialogue: 0,0:05:22.17,0:05:24.73,Main,Lilith,0000,0000,0000,,There's still work to do.
+Dialogue: 0,0:05:24.73,0:05:27.17,Main,Lilith,0000,0000,0000,,I can't rest now.
+Dialogue: 0,0:05:27.17,0:05:29.49,Main,Yuuri,0000,0000,0000,,Wh-What are you talking about?
+Dialogue: 0,0:05:29.49,0:05:31.35,Main,Yuuri,0000,0000,0000,,You're clearly not walking straight!
+Dialogue: 0,0:05:31.66,0:05:32.75,Main,Yuuri,0000,0000,0000,,Take a break.
+Dialogue: 0,0:05:32.75,0:05:35.12,Main,Yuuri,0000,0000,0000,,I'll call a doctor. Just...
+Dialogue: 0,0:05:37.39,0:05:38.61,Main,Lilith,0000,0000,0000,,I'm fine.
+Dialogue: 0,0:05:39.41,0:05:41.33,Main,Yuuri,0000,0000,0000,,L-Lilith...
+Dialogue: 0,0:05:41.33,0:05:43.61,Main,Lilith,0000,0000,0000,,I'm a maid.
+Dialogue: 0,0:05:43.61,0:05:46.91,Main,Lilith,0000,0000,0000,,My job is to take care of you.
+Dialogue: 0,0:05:47.31,0:05:53.08,Main,Lilith,0000,0000,0000,,But if I'm like this... I won't get \Nto be by your side anymore.
+Dialogue: 0,0:05:54.31,0:05:56.25,Main,Lilith,0000,0000,0000,,I'm all right.
+Dialogue: 0,0:05:56.25,0:05:58.30,Main,Lilith,0000,0000,0000,,Please let me work.
+Dialogue: 0,0:05:58.30,0:05:59.68,Main,Yuuri,0000,0000,0000,,No!
+Dialogue: 0,0:05:59.99,0:06:01.08,Main,Lilith,0000,0000,0000,,But...
+Dialogue: 0,0:06:01.08,0:06:02.41,Main,Yuuri,0000,0000,0000,,Don't worry about it.
+Dialogue: 0,0:06:03.54,0:06:07.32,Main,Yuuri,0000,0000,0000,,I wouldn't let you go for a reason like that.
+Dialogue: 0,0:06:08.22,0:06:10.68,Main,Yuuri,0000,0000,0000,,You're worrying too much, Lilith.
+Dialogue: 0,0:06:11.79,0:06:13.68,Main,Yuuri,0000,0000,0000,,Rest up until you're better.
+Dialogue: 0,0:06:18.84,0:06:19.95,Main,Lilith,0000,0000,0000,,Okay.
+Dialogue: 0,0:06:26.08,0:06:27.82,Main,Yuuri,0000,0000,0000,,Are you all better?
+Dialogue: 0,0:06:28.87,0:06:30.78,Main,Lilith,0000,0000,0000,,Yes, thank you.
+Dialogue: 0,0:06:30.78,0:06:33.84,Main,Lilith,0000,0000,0000,,I'm sorry about last night.
+Dialogue: 0,0:06:34.10,0:06:35.21,Main,Yuuri,0000,0000,0000,,It's fine.
+Dialogue: 0,0:06:35.21,0:06:38.33,Main,Yuuri,0000,0000,0000,,When you aren't well, it throws me off, too.
+Dialogue: 0,0:06:38.63,0:06:40.15,Main,Lilith,0000,0000,0000,,Young master...
+Dialogue: 0,0:06:40.15,0:06:43.19,Main,Yuuri,0000,0000,0000,,Although, I was surprised \Nto see you like that.
+Dialogue: 0,0:06:46.28,0:06:48.47,Main,Yuuri,0000,0000,0000,,Huh? Your face is red.
+Dialogue: 0,0:06:48.47,0:06:50.32,Main,Yuuri,0000,0000,0000,,Do you still have a fever?
+Dialogue: 0,0:06:51.10,0:06:52.27,Main,Lilith,0000,0000,0000,,No...
+Dialogue: 0,0:06:52.27,0:06:54.65,Main,Yuuri,0000,0000,0000,,You'd better not be pushing yourself again.
+Dialogue: 0,0:07:00.33,0:07:01.60,Main,Lilith,0000,0000,0000,,I'm fine.
+Dialogue: 0,0:07:01.60,0:07:03.32,Main,Yuuri,0000,0000,0000,,Why won't you look at me?
+Dialogue: 0,0:07:03.32,0:07:06.08,Main,Yuuri,0000,0000,0000,,Are you sure we shouldn't get the \Ndoctor to take another look at you?
+Dialogue: 0,0:07:06.70,0:07:07.71,Main,Yuuri,0000,0000,0000,,Why are you running?!
+Dialogue: 0,0:07:07.71,0:07:08.95,Main,Yuuri,0000,0000,0000,,Lilith!
+Dialogue: 0,0:07:09.37,0:07:13.33,sign_10295_115_The_Maid_I_Hired,Lilith,0000,0000,0000,,The {\fs30\c&H953CA0&}Maid {\c\fs26}I Hired Recently\NIs {\fs30\c&H953CA0&}Mysterious
+Dialogue: 0,0:07:09.76,0:07:12.71,Top,Lilith,0000,0000,0000,,{\i1}The Maid I Hired Recently Is Mysterious.
+Dialogue: 0,0:07:18.31,0:07:22.60,Italics,Lilith,0000,0000,0000,,I have to make up for the time \NI spent sick in bed yesterday.
+Dialogue: 0,0:07:28.42,0:07:29.45,Main,Lilith,0000,0000,0000,,Young master?!
+Dialogue: 0,0:07:29.45,0:07:30.84,Main,Lilith,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:07:30.84,0:07:31.99,Main,Yuuri,0000,0000,0000,,Cleaning the windows.
+Dialogue: 0,0:07:31.99,0:07:33.91,Main,Yuuri,0000,0000,0000,,I thought I'd give you a hand.
+Dialogue: 0,0:07:33.91,0:07:35.34,Main,Lilith,0000,0000,0000,,You don't have to—
+Dialogue: 0,0:07:35.34,0:07:38.07,Main,Yuuri,0000,0000,0000,,You sweep next, right? Where should I start?
+Dialogue: 0,0:07:40.51,0:07:41.33,Main,Lilith,0000,0000,0000,,Um...
+Dialogue: 0,0:07:41.33,0:07:45.23,Main,Lilith,0000,0000,0000,,I do appreciate it, \Nbut the chores are my duty.
+Dialogue: 0,0:07:45.23,0:07:47.11,Main,Lilith,0000,0000,0000,,Please get some rest, young master.
+Dialogue: 0,0:07:47.46,0:07:52.97,Main,Lilith,0000,0000,0000,,I'll take care of all your personal needs.
+Dialogue: 0,0:07:52.97,0:07:53.61,Main,Lilith,0000,0000,0000,,Okay?
+Dialogue: 0,0:07:54.12,0:07:56.09,Main,Yuuri,0000,0000,0000,,It's faster if we do it together.
+Dialogue: 0,0:07:56.09,0:07:58.16,Main,Lilith,0000,0000,0000,,That's true, but...
+Dialogue: 0,0:07:58.44,0:08:02.04,Main,Yuuri,0000,0000,0000,,I'm just sitting around at this \Ntime of the day anyway.
+Dialogue: 0,0:08:02.04,0:08:05.54,Main,Yuuri,0000,0000,0000,,I don't want to make you work by \Nyourself right after you were sick.
+Dialogue: 0,0:08:05.54,0:08:06.78,Main,Lilith,0000,0000,0000,,Young master...
+Dialogue: 0,0:08:06.78,0:08:12.04,Main,Yuuri,0000,0000,0000,,Besides, I want to spend as \Nmuch time with you as I can.
+Dialogue: 0,0:08:12.78,0:08:15.91,Main,Yuuri,0000,0000,0000,,I want to spend every second I can with you.
+Dialogue: 0,0:08:16.25,0:08:17.25,Main,Yuuri,0000,0000,0000,,Is that wrong?
+Dialogue: 0,0:08:20.74,0:08:21.76,Main,Lilith,0000,0000,0000,,No.
+Dialogue: 0,0:08:25.36,0:08:27.20,Main,Yuuri,0000,0000,0000,,That just leaves the entryway, right?
+Dialogue: 0,0:08:27.20,0:08:27.80,Main,Lilith,0000,0000,0000,,Yes.
+Dialogue: 0,0:08:27.80,0:08:31.34,Main,Lilith,0000,0000,0000,,After we're done sweeping, \Nwe'll prepare dinner.
+Dialogue: 0,0:08:31.61,0:08:32.51,Main,Yuuri,0000,0000,0000,,Right.
+Dialogue: 0,0:08:32.51,0:08:33.88,Main,Yuuri,0000,0000,0000,,I'll help, too.
+Dialogue: 0,0:08:36.45,0:08:37.71,Main,Lilith,0000,0000,0000,,Are you all right?
+Dialogue: 0,0:08:37.71,0:08:39.24,Main,Lilith,0000,0000,0000,,It's not my cold, is it?
+Dialogue: 0,0:08:39.24,0:08:40.40,Main,Yuuri,0000,0000,0000,,No.
+Dialogue: 0,0:08:40.40,0:08:41.92,Main,Yuuri,0000,0000,0000,,I'm just a bit chilled.
+Dialogue: 0,0:08:44.16,0:08:45.78,Main,Lilith,0000,0000,0000,,Just a moment.
+Dialogue: 0,0:08:50.31,0:08:51.51,Main,Lilith,0000,0000,0000,,How's that?
+Dialogue: 0,0:08:51.51,0:08:53.36,Main,Lilith,0000,0000,0000,,Are you warmer now?
+Dialogue: 0,0:08:53.36,0:08:54.39,Main,Yuuri,0000,0000,0000,,Yeah.
+Dialogue: 0,0:08:54.39,0:08:55.31,Italics,Yuuri,0000,0000,0000,,But...
+Dialogue: 0,0:08:55.68,0:08:57.80,Italics,Yuuri,0000,0000,0000,,Isn't she cold at all?
+Dialogue: 0,0:08:57.80,0:09:00.91,Italics,Yuuri,0000,0000,0000,,I've always thought the way she dresses...
+Dialogue: 0,0:09:00.91,0:09:02.83,Italics,Yuuri,0000,0000,0000,,is really suspicious!
+Dialogue: 0,0:09:02.83,0:09:06.51,Main,Yuuri,0000,0000,0000,,Why are you always so exposed?
+Dialogue: 0,0:09:06.51,0:09:08.16,Main,Yuuri,0000,0000,0000,,What for?!
+Dialogue: 0,0:09:09.54,0:09:11.57,Main,Lilith,0000,0000,0000,,What else would it be for?
+Dialogue: 0,0:09:11.93,0:09:16.44,Main,Lilith,0000,0000,0000,,It's so you can learn about \Nwomanly charms, young master.
+Dialogue: 0,0:09:17.63,0:09:19.01,Main,Lilith,0000,0000,0000,,Young master?!
+Dialogue: 0,0:09:19.01,0:09:21.29,Main,Yuuri,0000,0000,0000,,You {\i1}are{\i0} cold!
+Dialogue: 0,0:09:22.97,0:09:25.18,Main,Yuuri,0000,0000,0000,,Take care of yourself, too.
+Dialogue: 0,0:09:25.18,0:09:27.57,Main,Yuuri,0000,0000,0000,,What if you catch a cold again?
+Dialogue: 0,0:09:27.57,0:09:30.63,Main,Yuuri,0000,0000,0000,,You're a precious member of my family.
+Dialogue: 0,0:09:34.62,0:09:36.41,Main,Lilith,0000,0000,0000,,Thank you.
+Dialogue: 0,0:09:42.38,0:09:45.43,Main,Lilith,0000,0000,0000,,Maybe catching a cold isn't so bad.
+Dialogue: 0,0:09:46.56,0:09:47.90,Main,Yuuri,0000,0000,0000,,Did you say something?
+Dialogue: 0,0:09:47.90,0:09:50.17,Main,Lilith,0000,0000,0000,,No, um...
+Dialogue: 0,0:09:50.63,0:09:52.09,Main,Lilith,0000,0000,0000,,It's nothing.
+Dialogue: 0,0:09:52.09,0:09:53.54,Main,Lilith,0000,0000,0000,,Now, let's get cleaning.
+Dialogue: 0,0:09:54.16,0:09:56.18,Main,Yuuri,0000,0000,0000,,What?! That was suspicious!
+Dialogue: 0,0:09:56.18,0:09:57.39,Main,Yuuri,0000,0000,0000,,Lilith!
+Dialogue: 0,0:10:00.09,0:10:02.54,Main,Yuuri,0000,0000,0000,,I see. That's a plan.
+Dialogue: 0,0:10:02.89,0:10:03.70,Main,Lilith,0000,0000,0000,,Yes.
+Dialogue: 0,0:10:03.70,0:10:06.00,Main,Lilith,0000,0000,0000,,I think we can make it work in time.
+Dialogue: 0,0:10:09.67,0:10:10.83,Main,Yuuri,0000,0000,0000,,All right.
+Dialogue: 0,0:10:10.83,0:10:12.26,Main,Yuuri,0000,0000,0000,,I trust you, Lilith.
+Dialogue: 0,0:10:12.26,0:10:13.80,Main,Yuuri,0000,0000,0000,,I'll be a sage.
+Dialogue: 0,0:10:14.12,0:10:15.47,Main,Lilith,0000,0000,0000,,You can count on me.
+Dialogue: 0,0:10:15.47,0:10:19.68,Main,Lilith,0000,0000,0000,,I'll complete the costume \Nbefore the Halloween party.
+Dialogue: 0,0:10:19.97,0:10:20.77,Main,Yuuri,0000,0000,0000,,Yeah.
+Dialogue: 0,0:10:20.77,0:10:24.48,Main,Yuuri,0000,0000,0000,,I'm going to dress up really \Nawesome and surprise Gojouin.
+Dialogue: 0,0:10:24.48,0:10:27.76,Main,Lilith,0000,0000,0000,,To think Gojouin-sama \Ninvited you to a party...
+Dialogue: 0,0:10:27.76,0:10:30.78,Main,Lilith,0000,0000,0000,,The two of you have become \Nvery close, haven't you?
+Dialogue: 0,0:10:30.78,0:10:32.75,Main,Yuuri,0000,0000,0000,,Do you think so?
+Dialogue: 0,0:10:32.75,0:10:33.52,Main,Lilith,0000,0000,0000,,Yes.
+Dialogue: 0,0:10:33.52,0:10:36.21,Main,Lilith,0000,0000,0000,,I think she's a lovely friend.
+Dialogue: 0,0:10:37.95,0:10:40.28,Main,Yuuri,0000,0000,0000,,Y-You're amazing, Lilith.
+Dialogue: 0,0:10:40.28,0:10:44.33,Main,Yuuri,0000,0000,0000,,You can cook and take care of the house, \Nand you're even good at sewing.
+Dialogue: 0,0:10:44.33,0:10:45.50,Main,Lilith,0000,0000,0000,,Not at all.
+Dialogue: 0,0:10:45.50,0:10:48.71,Main,Lilith,0000,0000,0000,,I used to do it a lot at the \Nmansion I worked at before...
+Dialogue: 0,0:10:48.71,0:10:49.88,Main,Yuuri,0000,0000,0000,,I see.
+Dialogue: 0,0:10:50.13,0:10:53.38,Main,Yuuri,0000,0000,0000,,You were a dependable maid \Neverywhere you went, huh?
+Dialogue: 0,0:10:54.88,0:10:55.94,Main,Lilith,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:10:55.94,0:10:59.32,Main,Lilith,0000,0000,0000,,What color shall we make the \Nstone at the top of your staff?
+Dialogue: 0,0:10:59.32,0:11:03.08,Main,Lilith,0000,0000,0000,,I suppose it should be red or blue.
+Dialogue: 0,0:11:03.08,0:11:04.74,Main,Yuuri,0000,0000,0000,,Let me think...
+Dialogue: 0,0:11:05.26,0:11:08.49,Main,Yuuri,0000,0000,0000,,I think I want it to be \Na color that you like.
+Dialogue: 0,0:11:09.79,0:11:11.00,Main,Lilith,0000,0000,0000,,Understood.
+Dialogue: 0,0:11:11.53,0:11:13.64,Main,Yuuri,0000,0000,0000,,And what about you?
+Dialogue: 0,0:11:14.47,0:11:18.43,Main,Yuuri,0000,0000,0000,,Gojouin wants you to come to the party, too.
+Dialogue: 0,0:11:18.43,0:11:20.56,Main,Yuuri,0000,0000,0000,,You'll dress up too, of course, right?
+Dialogue: 0,0:11:21.62,0:11:23.72,Main,Yuuri,0000,0000,0000,,What, don't you want to?
+Dialogue: 0,0:11:23.72,0:11:25.53,Main,Lilith,0000,0000,0000,,It's not that I don't want to, but...
+Dialogue: 0,0:11:26.15,0:11:32.24,Main,Lilith,0000,0000,0000,,Do you wish so strongly to see me dress up?
+Dialogue: 0,0:11:33.01,0:11:34.25,Main,Yuuri,0000,0000,0000,,Yeah, I do.
+Dialogue: 0,0:11:34.25,0:11:35.37,Main,Yuuri,0000,0000,0000,,I really do!
+Dialogue: 0,0:11:35.37,0:11:36.72,Main,Yuuri,0000,0000,0000,,You'd be cute for sure.
+Dialogue: 0,0:11:36.72,0:11:38.80,Main,Yuuri,0000,0000,0000,,Any costume you wear \Nwould look good on you!
+Dialogue: 0,0:11:41.50,0:11:44.95,Main,Yuuri,0000,0000,0000,,I want to make some Halloween \Nmemories with you.
+Dialogue: 0,0:11:47.00,0:11:48.19,Main,Lilith,0000,0000,0000,,Young master...
+Dialogue: 0,0:11:49.26,0:11:50.62,Main,Lilith,0000,0000,0000,,Understood.
+Dialogue: 0,0:11:51.41,0:11:53.75,Main,Lilith,0000,0000,0000,,I'll dress up with you.
+Dialogue: 0,0:11:53.75,0:11:54.89,Main,Yuuri,0000,0000,0000,,Yay!
+Dialogue: 0,0:11:54.89,0:11:56.08,Main,Yuuri,0000,0000,0000,,What are you going to be?
+Dialogue: 0,0:11:56.08,0:11:57.31,Main,Yuuri,0000,0000,0000,,A witch, probably?
+Dialogue: 0,0:11:57.31,0:11:59.58,Main,Yuuri,0000,0000,0000,,Although you're already \Nenough of a witch as it is.
+Dialogue: 0,0:12:00.15,0:12:02.03,Main,Lilith,0000,0000,0000,,Let's see...
+Dialogue: 0,0:12:05.72,0:12:08.84,Main,Lilith,0000,0000,0000,,Trick or treat!
+Dialogue: 0,0:12:10.10,0:12:11.19,Main,Tsukasa,0000,0000,0000,,My!
+Dialogue: 0,0:12:11.19,0:12:12.79,Main,Tsukasa,0000,0000,0000,,My, my, my!
+Dialogue: 0,0:12:12.79,0:12:15.69,Main,Tsukasa,0000,0000,0000,,Your costumes are both fantastic!
+Dialogue: 0,0:12:15.69,0:12:17.10,Main,Yuuri,0000,0000,0000,,I'm a sage, and...
+Dialogue: 0,0:12:18.82,0:12:20.22,Main,Lilith,0000,0000,0000,,I'm a dragon.
+Dialogue: 0,0:12:23.48,0:12:26.76,Main,Lilith,0000,0000,0000,,A dragon that previously tried \Nto destroy the human realm
+Dialogue: 0,0:12:26.76,0:12:33.65,Main,Lilith,0000,0000,0000,,was awakened by the gentle sage's love and \Npledged to protect him with her life.
+Dialogue: 0,0:12:33.65,0:12:36.21,Main,Lilith,0000,0000,0000,,That's the back story, isn't it?
+Dialogue: 0,0:12:36.21,0:12:39.67,Main,Tsukasa,0000,0000,0000,,You look great together, \Nno matter what anyone says!
+Dialogue: 0,0:12:40.70,0:12:43.78,Main,Fujisaki,0000,0000,0000,,Young lady, you've made \Nthings awkward for them.
+Dialogue: 0,0:12:45.50,0:12:49.50,Main,Tsukasa,0000,0000,0000,,Thank you for coming over today.
+Dialogue: 0,0:12:49.50,0:12:53.07,Main,Tsukasa,0000,0000,0000,,I'll show you the best hospitality I can.
+Dialogue: 0,0:12:53.07,0:12:55.81,Main,Tsukasa,0000,0000,0000,,Please enjoy your stay.
+Dialogue: 0,0:13:00.26,0:13:03.77,Main,Tsukasa,0000,0000,0000,,Now... Happy Halloween!
+Dialogue: 0,0:13:04.16,0:13:07.53,Main,Yuuri,0000,0000,0000,,This is incredible. I've never seen \Nany of these pastries before.
+Dialogue: 0,0:13:07.77,0:13:12.91,Main,Tsukasa,0000,0000,0000,,My patissier worked extra hard for you two.
+Dialogue: 0,0:13:13.33,0:13:14.49,Main,Yuuri,0000,0000,0000,,Wow...
+Dialogue: 0,0:13:14.49,0:13:15.56,Main,Yuuri,0000,0000,0000,,Thank you.
+Dialogue: 0,0:13:17.62,0:13:18.96,Main,Yuuri,0000,0000,0000,,This is good!
+Dialogue: 0,0:13:18.96,0:13:20.74,Main,Yuuri,0000,0000,0000,,It melts in my mouth.
+Dialogue: 0,0:13:21.03,0:13:22.64,Main,Yuuri,0000,0000,0000,,What is this called?
+Dialogue: 0,0:13:22.64,0:13:24.46,Main,Tsukasa,0000,0000,0000,,They're polvorones.
+Dialogue: 0,0:13:28.01,0:13:30.91,Main,Lilith,0000,0000,0000,,This egg tart is exquisite, as well.
+Dialogue: 0,0:13:30.91,0:13:34.56,Top,Yuuri,0000,0000,0000,,Though your cooking is great, too, Lilith.
+Dialogue: 0,0:13:31.65,0:13:34.31,Italics,Tsukasa,0000,0000,0000,,Look at how happy they are...
+Dialogue: 0,0:13:34.31,0:13:37.06,Italics,Tsukasa,0000,0000,0000,,I'm so glad I planned this party.
+Dialogue: 0,0:13:34.94,0:13:36.36,Top,Lilith,0000,0000,0000,,Thank you.
+Dialogue: 0,0:13:37.06,0:13:38.27,Main,Yuuri,0000,0000,0000,,Gojouin...
+Dialogue: 0,0:13:38.86,0:13:41.18,Main,Yuuri,0000,0000,0000,,Thanks for inviting us today.
+Dialogue: 0,0:13:41.18,0:13:44.24,Main,Yuuri,0000,0000,0000,,I've never dressed up or \Nbeen to a Halloween party,
+Dialogue: 0,0:13:44.60,0:13:46.85,Main,Yuuri,0000,0000,0000,,but it's more fun than I imagined.
+Dialogue: 0,0:13:48.33,0:13:49.77,Main,Tsukasa,0000,0000,0000,,Yuuri-san...
+Dialogue: 0,0:13:51.00,0:13:52.57,Main,Yuuri,0000,0000,0000,,And thank you, too, Lilith.
+Dialogue: 0,0:13:52.57,0:13:54.86,Main,Yuuri,0000,0000,0000,,For making my costume for today.
+Dialogue: 0,0:13:55.22,0:13:58.11,Main,Tsukasa,0000,0000,0000,,My, you made it yourself, Lilith-san?
+Dialogue: 0,0:13:58.11,0:13:59.66,Main,Tsukasa,0000,0000,0000,,That's impressive.
+Dialogue: 0,0:13:59.66,0:14:01.18,Main,Lilith,0000,0000,0000,,Not at all.
+Dialogue: 0,0:14:01.18,0:14:04.53,Main,Yuuri,0000,0000,0000,,By the way, you made the stone \Nfor my staff green, huh?
+Dialogue: 0,0:14:04.88,0:14:07.62,Main,Yuuri,0000,0000,0000,,I did tell you to choose \Na color that you like.
+Dialogue: 0,0:14:07.62,0:14:09.66,Main,Yuuri,0000,0000,0000,,So you like green? That's surprising.
+Dialogue: 0,0:14:11.17,0:14:11.89,Main,Lilith,0000,0000,0000,,Yes.
+Dialogue: 0,0:14:12.63,0:14:14.88,Main,Lilith,0000,0000,0000,,It's gentle and kind.
+Dialogue: 0,0:14:14.88,0:14:16.94,Main,Lilith,0000,0000,0000,,It's my favorite color.
+Dialogue: 0,0:14:19.08,0:14:21.76,Italics,Tsukasa,0000,0000,0000,,Front row seats! Yes!
+Dialogue: 0,0:14:22.54,0:14:24.02,Italics,Fujisaki,0000,0000,0000,,She's so excited.
+Dialogue: 0,0:14:24.44,0:14:26.41,Italics,Fujisaki,0000,0000,0000,,She must really be having fun.
+Dialogue: 0,0:14:28.98,0:14:32.15,Main,Fujisaki,0000,0000,0000,,Huh? I'm not dressing up. Absolutely not.
+Dialogue: 0,0:14:32.15,0:14:35.28,Main,Tsukasa,0000,0000,0000,,Sage, dragon, hero...
+Dialogue: 0,0:14:35.28,0:14:37.00,Main,Tsukasa,0000,0000,0000,,All we need to complete the party is...
+Dialogue: 0,0:14:38.78,0:14:39.87,Main,A,0000,0000,0000,,Please, please!
+Dialogue: 0,0:14:39.87,0:14:41.49,Main,B,0000,0000,0000,,Don't be shy!
+Dialogue: 0,0:14:44.44,0:14:48.49,Main,Fujisaki,0000,0000,0000,,I-Is this some kind of torture?
+Dialogue: 0,0:14:48.79,0:14:50.02,Main,Tsukasa,0000,0000,0000,,My!
+Dialogue: 0,0:14:50.02,0:14:51.99,Main,Tsukasa,0000,0000,0000,,My, my, my, my!
+Dialogue: 0,0:14:51.99,0:14:53.10,Main,Yuuri,0000,0000,0000,,Wow.
+Dialogue: 0,0:14:53.10,0:14:55.00,Main,Lilith,0000,0000,0000,,You look beautiful.
+Dialogue: 0,0:14:55.00,0:14:57.59,Main,Fujisaki,0000,0000,0000,,Isn't it weird to be dressed up\Nas a princess for Halloween?
+Dialogue: 0,0:14:57.92,0:15:00.60,Main,Fujisaki,0000,0000,0000,,It isn't weird at all!
+Dialogue: 0,0:15:00.60,0:15:02.56,Main,Fujisaki,0000,0000,0000,,It's the best!
+Dialogue: 0,0:15:02.89,0:15:05.26,Main,Fujisaki,0000,0000,0000,,That's why you're my butler.
+Dialogue: 0,0:15:06.49,0:15:09.35,Main,Lilith,0000,0000,0000,,I never thought I'd get to \Nsee Fujisaki-san like this.
+Dialogue: 0,0:15:09.35,0:15:12.68,Main,Yuuri,0000,0000,0000,,It's a different look for her, \Nbut it suits her really well.
+Dialogue: 0,0:15:16.34,0:15:18.40,Main,Fujisaki,0000,0000,0000,,Fine, I don't care anymore.
+Dialogue: 0,0:15:19.65,0:15:22.79,Main,Tsukasa,0000,0000,0000,,Why don't we have a photo shoot, then?
+Dialogue: 0,0:15:24.12,0:15:27.51,Main,Fujisaki,0000,0000,0000,,Anything but that!
+Dialogue: 0,0:15:33.90,0:15:36.40,Main,Tsukasa,0000,0000,0000,,That was so much fun.
+Dialogue: 0,0:15:36.40,0:15:38.09,Main,Fujisaki,0000,0000,0000,,I'm glad to hear that.
+Dialogue: 0,0:15:38.09,0:15:41.86,Main,Tsukasa,0000,0000,0000,,It's because you participated with us.
+Dialogue: 0,0:15:41.86,0:15:44.46,Main,Tsukasa,0000,0000,0000,,I know I made you uncomfortable.
+Dialogue: 0,0:15:44.46,0:15:46.55,Main,Fujisaki,0000,0000,0000,,N-Not at all.
+Dialogue: 0,0:15:46.55,0:15:48.75,Main,Tsukasa,0000,0000,0000,,I understand, you know.
+Dialogue: 0,0:15:48.75,0:15:52.46,Main,Tsukasa,0000,0000,0000,,You were putting up with \Nmy selfishness for my sake.
+Dialogue: 0,0:15:52.46,0:15:53.74,Main,Fujisaki,0000,0000,0000,,Young lady...
+Dialogue: 0,0:15:53.74,0:15:56.95,Main,Tsukasa,0000,0000,0000,,So thank you all the more.
+Dialogue: 0,0:16:00.06,0:16:01.21,Main,Fujisaki,0000,0000,0000,,Thank you, too—
+Dialogue: 0,0:16:00.43,0:16:02.79,Main,Tsukasa,0000,0000,0000,,What should we do for next year's costumes?
+Dialogue: 0,0:16:04.08,0:16:06.24,Main,Fujisaki,0000,0000,0000,,Young lady...
+Dialogue: 0,0:16:10.23,0:16:11.65,Main,Tsukasa,0000,0000,0000,,Yuuri-san!
+Dialogue: 0,0:16:11.65,0:16:13.41,Main,Tsukasa,0000,0000,0000,,Wait for me!
+Dialogue: 0,0:16:13.95,0:16:15.09,Main,Yuuri,0000,0000,0000,,Gojouin.
+Dialogue: 0,0:16:15.09,0:16:16.98,Main,Tsukasa,0000,0000,0000,,Thank goodness I made it.
+Dialogue: 0,0:16:20.12,0:16:22.34,Main,Tsukasa,0000,0000,0000,,Please take this, if you'd like.
+Dialogue: 0,0:16:26.68,0:16:27.93,Main,Yuuri,0000,0000,0000,,Thanks.
+Dialogue: 0,0:16:27.93,0:16:31.15,Main,Yuuri,0000,0000,0000,,But didn't your butler say no photos?
+Dialogue: 0,0:16:31.15,0:16:34.30,Main,Tsukasa,0000,0000,0000,,I'd never let such a photo \Nopportunity go to waste.
+Dialogue: 0,0:16:34.30,0:16:35.43,Main,Yuuri,0000,0000,0000,,I see.
+Dialogue: 0,0:16:39.69,0:16:43.94,Main,Tsukasa,0000,0000,0000,,By the way, I noticed Lilith-san \Nhasn't come to pick you up today.
+Dialogue: 0,0:16:44.52,0:16:47.62,Main,Yuuri,0000,0000,0000,,I'm sure she's busy with work.
+Dialogue: 0,0:16:47.62,0:16:49.41,Main,Yuuri,0000,0000,0000,,I have to help when I get home, too.
+Dialogue: 0,0:16:49.72,0:16:51.36,Main,Tsukasa,0000,0000,0000,,Huh? Help?
+Dialogue: 0,0:16:51.36,0:16:53.64,Main,Yuuri,0000,0000,0000,,Lilith is the only maid I have.
+Dialogue: 0,0:16:53.64,0:16:55.71,Main,Yuuri,0000,0000,0000,,I want to do everything I can.
+Dialogue: 0,0:16:55.71,0:16:56.74,Main,Tsukasa,0000,0000,0000,,My!
+Dialogue: 0,0:16:56.98,0:17:00.71,Main,Tsukasa,0000,0000,0000,,The two of you are bound by such a warm bond.
+Dialogue: 0,0:17:04.86,0:17:06.00,Main,Lilith,0000,0000,0000,,Oh, no.
+Dialogue: 0,0:17:06.00,0:17:07.37,Main,Lilith,0000,0000,0000,,I'm late.
+Dialogue: 0,0:17:07.37,0:17:09.64,Main,Lilith,0000,0000,0000,,I have to hurry before the \Nyoung master comes home.
+Dialogue: 0,0:17:10.08,0:17:12.60,Main,Deliveryman,0000,0000,0000,,Hello. Delivery.
+Dialogue: 0,0:17:12.60,0:17:13.88,Main,Lilith,0000,0000,0000,,Coming.
+Dialogue: 0,0:17:26.90,0:17:28.44,Main,Yuuri,0000,0000,0000,,A bond...
+Dialogue: 0,0:17:28.97,0:17:31.85,Italics,Yuuri,0000,0000,0000,,I did make some good memories with her.
+Dialogue: 0,0:17:31.85,0:17:35.09,Italics,Yuuri,0000,0000,0000,,And I feel like I get to see a \Ndifferent side of her every day.
+Dialogue: 0,0:17:36.38,0:17:37.70,Italics,Yuuri,0000,0000,0000,,And...
+Dialogue: 0,0:17:37.70,0:17:40.20,Flashback - Sus Maid,Lilith,0000,0000,0000,,Welcome home, young master.
+Dialogue: 0,0:17:40.90,0:17:43.14,Italics,Yuuri,0000,0000,0000,,I'm not alone when I come home.
+Dialogue: 0,0:17:44.02,0:17:46.65,Italics,Yuuri,0000,0000,0000,,That makes me happy.
+Dialogue: 0,0:17:47.10,0:17:51.16,Italics,Yuuri,0000,0000,0000,,I feel like she's stopped being \Nso suspicious lately, too.
+Dialogue: 0,0:17:52.46,0:17:55.35,Italics,Yuuri,0000,0000,0000,,I can't wait to see Lilith.
+Dialogue: 0,0:17:57.49,0:17:58.14,Main,Yuuri,0000,0000,0000,,I'm home.
+Dialogue: 0,0:18:01.55,0:18:03.97,Main,Lilith,0000,0000,0000,,Welcome home, young master.
+Dialogue: 0,0:18:04.48,0:18:06.00,Italics,Yuuri,0000,0000,0000,,Suspicious!
+Dialogue: 0,0:18:06.00,0:18:08.22,Italics,Yuuri,0000,0000,0000,,She hid something just now, didn't she?
+Dialogue: 0,0:18:08.22,0:18:09.81,Italics,Yuuri,0000,0000,0000,,What was that?
+Dialogue: 0,0:18:09.81,0:18:11.15,Italics,Yuuri,0000,0000,0000,,Something's suspicious.
+Dialogue: 0,0:18:11.15,0:18:13.87,Main,Lilith,0000,0000,0000,,What's the matter? You're staring.
+Dialogue: 0,0:18:14.18,0:18:18.59,Main,Lilith,0000,0000,0000,,Did you miss me that much \Nwhile you were at school?
+Dialogue: 0,0:18:18.95,0:18:20.10,Main,Yuuri,0000,0000,0000,,No!
+Dialogue: 0,0:18:20.10,0:18:24.10,Main,Yuuri,0000,0000,0000,,I mean, yes, I was thinking about \Nyou all day during class...
+Dialogue: 0,0:18:24.10,0:18:29.17,Main,Yuuri,0000,0000,0000,,I couldn't focus on studying because I \Nwas wondering what you were up to...
+Dialogue: 0,0:18:30.69,0:18:33.45,Main,Lilith,0000,0000,0000,,Please focus when you're studying.
+Dialogue: 0,0:18:33.92,0:18:36.03,Main,Yuuri,0000,0000,0000,,But that's not the point right now!
+Dialogue: 0,0:18:36.03,0:18:38.35,Main,Yuuri,0000,0000,0000,,What did you just hide?
+Dialogue: 0,0:18:38.35,0:18:40.64,Main,Yuuri,0000,0000,0000,,You're holding something \Nbehind you, aren't you?
+Dialogue: 0,0:18:42.53,0:18:45.97,Main,Lilith,0000,0000,0000,,I'll give you a proper explanation later.
+Dialogue: 0,0:18:46.81,0:18:50.50,Main,Lilith,0000,0000,0000,,But first, young master, \Nplease go wash your hands.
+Dialogue: 0,0:18:50.50,0:18:53.16,Main,Lilith,0000,0000,0000,,I'm going to prepare dinner.
+Dialogue: 0,0:18:56.86,0:18:58.43,Italics,Yuuri,0000,0000,0000,,Suspicious.
+Dialogue: 0,0:18:58.43,0:19:00.27,Italics,Yuuri,0000,0000,0000,,Why won't she tell me now?
+Dialogue: 0,0:19:03.79,0:19:07.47,Italics,Yuuri,0000,0000,0000,,Why did she look so sad?
+Dialogue: 0,0:19:16.48,0:19:18.09,Italics,Yuuri,0000,0000,0000,,It tastes bland.
+Dialogue: 0,0:19:18.53,0:19:21.07,Italics,Yuuri,0000,0000,0000,,And Lilith won't say anything.
+Dialogue: 0,0:19:22.09,0:19:23.98,Italics,Yuuri,0000,0000,0000,,What is she hiding?
+Dialogue: 0,0:19:23.98,0:19:26.05,Italics,Yuuri,0000,0000,0000,,I'm so curious, I can't eat.
+Dialogue: 0,0:19:26.05,0:19:27.14,Main,Lilith,0000,0000,0000,,Young master...
+Dialogue: 0,0:19:27.45,0:19:34.40,Main,Lilith,0000,0000,0000,,Do you remember when you first ate my \Ncooking, the day I came to this mansion?
+Dialogue: 0,0:19:34.80,0:19:37.62,Main,Lilith,0000,0000,0000,,The look on your face as you\Ncautiously put it in your mouth...
+Dialogue: 0,0:19:37.62,0:19:41.27,Main,Lilith,0000,0000,0000,,And the look of bliss after you'd eaten.
+Dialogue: 0,0:19:41.27,0:19:47.62,Main,Lilith,0000,0000,0000,,That was the face that made me \Nglad I came to this mansion.
+Dialogue: 0,0:19:48.17,0:19:50.55,Main,Lilith,0000,0000,0000,,I still think about that often.
+Dialogue: 0,0:19:51.13,0:19:53.29,Main,Yuuri,0000,0000,0000,,L-Lilith...
+Dialogue: 0,0:19:56.16,0:20:00.12,Main,Lilith,0000,0000,0000,,Today will be the last day I speak with you.
+Dialogue: 0,0:20:02.47,0:20:04.29,Main,Lilith,0000,0000,0000,,I received a message.
+Dialogue: 0,0:20:04.76,0:20:09.19,Main,Lilith,0000,0000,0000,,I've been instructed to return to where \NI was before I came to this mansion.
+Dialogue: 0,0:20:09.69,0:20:12.78,Italics,Yuuri,0000,0000,0000,,So that message was what she was hiding.
+Dialogue: 0,0:20:13.39,0:20:17.39,Main,Lilith,0000,0000,0000,,I thought I'd have a little more \Ntime before I was found.
+Dialogue: 0,0:20:18.89,0:20:22.46,Main,Yuuri,0000,0000,0000,,Were you here without anyone's knowledge?
+Dialogue: 0,0:20:22.79,0:20:23.50,Main,Lilith,0000,0000,0000,,Yes.
+Dialogue: 0,0:20:24.58,0:20:25.53,Main,Lilith,0000,0000,0000,,So...
+Dialogue: 0,0:20:26.47,0:20:27.41,Main,Yuuri,0000,0000,0000,,No!
+Dialogue: 0,0:20:27.41,0:20:29.16,Main,Yuuri,0000,0000,0000,,I won't allow it!
+Dialogue: 0,0:20:30.42,0:20:35.25,Main,Yuuri,0000,0000,0000,,You still haven't lifted the spell that \Nmakes my heart race or makes me lonely!
+Dialogue: 0,0:20:35.48,0:20:38.45,Main,Yuuri,0000,0000,0000,,I don't know anything about who you are.
+Dialogue: 0,0:20:38.45,0:20:39.75,Main,Yuuri,0000,0000,0000,,You're still suspicious!
+Dialogue: 0,0:20:40.10,0:20:42.97,Main,Yuuri,0000,0000,0000,,I can't let you go anywhere else.
+Dialogue: 0,0:20:42.97,0:20:47.47,Main,Yuuri,0000,0000,0000,,You promised you wouldn't go anywhere \Nuntil I found out who you really are.
+Dialogue: 0,0:20:47.47,0:20:49.37,Main,Yuuri,0000,0000,0000,,And, and...
+Dialogue: 0,0:20:49.76,0:20:53.51,Main,Yuuri,0000,0000,0000,,You taught me that I'm not alone.
+Dialogue: 0,0:20:53.51,0:20:56.80,Main,Yuuri,0000,0000,0000,,You taught me that there's \Nso much to enjoy in life.
+Dialogue: 0,0:20:56.80,0:20:59.71,Main,Yuuri,0000,0000,0000,,I'm happy because you're here.
+Dialogue: 0,0:21:02.05,0:21:04.36,Main,Yuuri,0000,0000,0000,,{\i1}I'm{\i0} your master, Lilith!
+Dialogue: 0,0:21:11.01,0:21:12.59,Main,Lilith,0000,0000,0000,,Thank you.
+Dialogue: 0,0:21:16.68,0:21:18.19,Main,Yuuri,0000,0000,0000,,Are you sure you can throw it away?
+Dialogue: 0,0:21:18.56,0:21:19.39,Main,Lilith,0000,0000,0000,,Yes.
+Dialogue: 0,0:21:20.17,0:21:23.33,Main,Lilith,0000,0000,0000,,I'm your maid, after all.
+Dialogue: 0,0:21:23.80,0:21:25.72,Main,Lilith,0000,0000,0000,,Right, young master?
+Dialogue: 0,0:21:27.40,0:21:28.27,Main,Yuuri,0000,0000,0000,,Yeah.
+Dialogue: 0,0:21:31.22,0:21:32.33,Main,Lilith,0000,0000,0000,,Young master...
+Dialogue: 0,0:21:34.90,0:21:36.41,Main,Yuuri,0000,0000,0000,,I'm glad.
+Dialogue: 0,0:21:43.86,0:21:44.61,Main,Lilith,0000,0000,0000,,Yes.
+Dialogue: 0,0:23:18.97,0:23:23.96,Ep_Title - Sus Maid,Text,0000,0000,0000,,{\an5\blur2\pos(320,250)}Next Time\NEpisode 7: Not in My Textbook
+
+ 
